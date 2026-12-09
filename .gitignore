@@ -1,0 +1,27 @@
+# App build outputs
+timer/.gradle/
+timer/.kotlin/
+timer/build/
+timer/app/build/
+timer/app/.cxx/
+timer/extractor/target/
+timer/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Native build outputs
+timer/native/timer
+timer/native/zclean/*.o
+timer/native/zclean/*.ko
+timer/native/zclean/.*.cmd
+timer/native/zclean/*.mod
+timer/native/zclean/*.mod.c
+timer/native/zclean/Module.symvers
+timer/native/zclean/modules.order
+timer/native/zclean/.tmp_versions/
+
+# IDE
+.idea/
+*.iml

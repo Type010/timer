@@ -1,0 +1,19 @@
+stellar-extract
+===============
+
+This extractor contains code derived from GhostLock's `tools/extract_rs`:
+
+  https://github.com/YuKongA/ghostlock-app
+
+Copyright the GhostLock contributors.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Derived files:
+  - src/boot.rs
+  - src/btf.rs
+  - src/kallsyms.rs
+  - src/kallsyms_finder.rs
+  - src/error.rs
+
+Modifications: the CVE-2026-98260 timer profile emitter (src/main.rs) and the
+minimal crate layout. The in-image kallsyms/BTF recovery logic is unchanged.

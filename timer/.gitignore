@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+extractor/target/
+tmp-test/
+local.properties
+*.apk.idsig
+.asset_p0_secrets.json
